@@ -1,0 +1,6 @@
+{
+  "name": "CPU Scheduling Algorithm Simulator",
+  "description": "Interactive CPU Scheduling Algorithm Simulator and Learning Dashboard with real-time Gantt chart, step-by-step CPU animations, code explanations, and performance comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
